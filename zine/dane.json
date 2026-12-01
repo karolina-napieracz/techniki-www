@@ -8,8 +8,16 @@
         "styl": "Realizm"
     },
     {
+        "nazwa": "Majanaisse",
+        "styl": "Fantasy"
+    },
+    {
         "nazwa": "art_lover",
-        "styl": "Traditional art"
+        "styl": "Realizm"
+    },
+    {
+        "nazwa": "art_lover",
+        "styl": "Comic"
     },
     {
         "nazwa": "portrait.artist",
@@ -18,5 +26,9 @@
     {
         "nazwa": "digitart",
         "styl": "Digital art"
+    },
+    {
+        "nazwa": "digitart",
+        "styl": "Graphic design"
     }
 ]
