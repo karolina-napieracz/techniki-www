@@ -1,0 +1,22 @@
+[
+    {
+        "nazwa": "Caro",
+        "styl": "Comic art"
+    },
+    {
+        "nazwa": "Majanaisse",
+        "styl": "Realizm"
+    },
+    {
+        "nazwa": "art_lover",
+        "styl": "Traditional art"
+    },
+    {
+        "nazwa": "portrait.artist",
+        "styl": "Portrety"
+    },
+    {
+        "nazwa": "digitart",
+        "styl": "Digital art"
+    }
+]
