@@ -36,4 +36,3 @@ zeruj.addEventListener('click', () => {
 });
 
 render();
-//   „LICZNIK” (następny slajd)
