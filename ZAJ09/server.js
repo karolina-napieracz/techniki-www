@@ -23,3 +23,10 @@ app.get('/api/autor', (req, res) => {
         kierunek: 'informatyka stosowana'
     });
 });
+
+let ksiazki = [
+ { id: 1, tytul: 'Solaris', rok: 1961 },
+ { id: 2, tytul: 'Lalka', rok: 1890 },
+ { id: 3, tytul: 'Diuna', rok: 1965 },
+ { id: 4, tytul: 'Bieguni', rok: 2007 }
+];
