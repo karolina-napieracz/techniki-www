@@ -7,7 +7,8 @@ const stan = {
     { nazwa: 'Splendor', gracze: 4, wypozyczenia: 4 },
     { nazwa: 'Codenames', gracze: 8, wypozyczenia: 11 },
     { nazwa: 'Wsiąść do pociągu', gracze: 5, wypozyczenia: 6 },
-    { nazwa: 'Patchwork', gracze: 2, wypozyczenia: 3 }
+    { nazwa: 'Patchwork', gracze: 2, wypozyczenia: 3 },
+    {nazwa:  '<img src=x onerror=alert(1)>', gracze:3, wypozyczenia:4}
   ],
   odwrocone: false
 };
@@ -36,7 +37,7 @@ function render() {
     const li = document.createElement('li');
 
     const nazwa = document.createElement('strong');
-    nazwa.textContent = p.nazwa;
+    nazwa.innerHTML = p.nazwa;
 
     const meta = document.createElement('span');
     meta.className = 'meta';
